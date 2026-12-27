@@ -1,0 +1,25 @@
+body{
+    background: linear-gradient(lightblue, lightpink);
+    text-align: center;
+    min-height: 100vh;
+}
+h1 {
+    color:darkmagenta;
+}
+.treasure {
+    width: 250px;
+    padding: 20px;
+    margin: 50px auto;
+    background-color: plum;
+    border: 4px solid orchid;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+.treasure img {
+    width: 200px;
+    height: 180px;
+    object-fit: contain;
+}
+.treasure:hover {
+    background-color: lightcoral;
+}
